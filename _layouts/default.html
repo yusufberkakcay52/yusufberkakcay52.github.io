@@ -38,7 +38,7 @@
       {% assign parts = content | split: '<h2' %}
       <section class="intro">
         <div class="bio"><h2{{ parts[1] }}</div>
-        {% include liouville-sphere.html %}
+        {% include liouville-sphere.html interactive=true %}
       </section>
       {% for part in parts offset:2 %}
         <section class="catalog{% if forloop.last %} reports{% endif %}"><h2{{ part }}</section>

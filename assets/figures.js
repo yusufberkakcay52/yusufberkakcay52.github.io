@@ -179,6 +179,7 @@ function illustrate(canvas) {
     }
     reset();
     draw(project);
+    if (!canvas.hasAttribute('data-interactive')) return;
 
     let drag;
     canvas.addEventListener('pointerdown',event=>{
