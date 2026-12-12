@@ -120,6 +120,7 @@ canvas { display: block; width: 100% }
   margin-bottom: 8px;
   text-wrap: balance;
 }
+.skeleton-link { text-decoration: underline; text-underline-offset: 3px }
 .diagram figcaption em { color: var(--accent) }
 .catalog {
   border-top: 1px solid var(--rule);

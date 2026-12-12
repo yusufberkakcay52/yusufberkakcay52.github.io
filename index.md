@@ -17,6 +17,22 @@ E-Mail -> yusuf.akcay1@std.bogazici.edu.tr
 
 [CV](../projects/code/YUSUF_BERK_AKCAY_CURRICULUM_VITAE.pdf)
 
+## Presentations/Reports
+
+- [Dunkl-Pauli Oscillator](projects/dunkl.md)
+
+- [Solvable Structures](projects/solvable_structures.md)
+
+- [Bi-Hamiltonian Systems](projects/yavuznutku.md)
+
+- [Geometric Quantization](projects/quantization.md)
+
+- [N=4 Super Yang-Mills](projects/sym.md)
+
+- [Summer Internship](projects/internship.md)
+
+- [Skeleta in Complex Projective Line](projects/urdım.md)
+
 ## Computational Projects
 
 ### Basics
@@ -64,19 +80,3 @@ E-Mail -> yusuf.akcay1@std.bogazici.edu.tr
 - [Solitons](projects/soliton.md)
 
 - [Hirota Bilinear Form](projects/hirota.md)
-
-## Presentations/Reports
-
-- [Dunkl-Pauli Oscillator](projects/dunkl.md)
-
-- [Solvable Structures](projects/solvable_structures.md)
-
-- [Bi-Hamiltonian Systems](projects/yavuznutku.md)
-
-- [Geometric Quantization](projects/quantization.md)
-
-- [N=4 Super Yang-Mills](projects/sym.md)
-
-- [Summer Internship](projects/internship.md)
-
-- [Skeleta in Complex Projective Line](projects/urdım.md)

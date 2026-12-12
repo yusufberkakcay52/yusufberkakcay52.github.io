@@ -28,8 +28,8 @@
       </a>
       <nav>
         <a href="{{ home }}#about-myself">About Myself</a>
-        <a href="{{ home }}#computational-projects"{% if page.group == "projects" %} aria-current="location"{% endif %}>Computational Projects</a>
         <a href="{{ home }}#presentationsreports"{% if page.group == "talks" %} aria-current="location"{% endif %}>Presentations/<wbr>Reports</a>
+        <a href="{{ home }}#computational-projects"{% if page.group == "projects" %} aria-current="location"{% endif %}>Computational Projects</a>
       </nav>
     </div>
   </header>
@@ -41,7 +41,7 @@
         {% include liouville-sphere.html interactive=true %}
       </section>
       {% for part in parts offset:2 %}
-        <section class="catalog{% if forloop.last %} reports{% endif %}"><h2{{ part }}</section>
+        <section class="catalog{% if forloop.first %} reports{% endif %}"><h2{{ part }}</section>
       {% endfor %}
     {% else %}
       {{ content }}
