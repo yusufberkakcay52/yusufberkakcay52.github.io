@@ -89,7 +89,6 @@ function illustrate(canvas) {
     shade.addColorStop(.78,'#eff2f0');
     shade.addColorStop(1,'#d9e2e6');
 
-    let skeletonHitPath;
     function draw(project) {
       ctx.clearRect(-250,-250,500,500);
       stroke(rim,ink,1.6,shade);
@@ -119,13 +118,6 @@ function illustrate(canvas) {
 
       // Paint the far side first, including its markers, so near ones stay visible.
       const curves = skeleton.map(line=>line.map(project));
-      if (canvas.hasAttribute('data-interactive')) {
-        skeletonHitPath = new Path2D();
-        for (const [[x,y], ...points] of curves) {
-          skeletonHitPath.moveTo(x,y);
-          for (const [px,py] of points) skeletonHitPath.lineTo(px,py);
-        }
-      }
       for (const front of [false,true]) {
         const color = front ? orange : '#d58e6b';
         ctx.setLineDash(front ? [] : [5,6]);
@@ -188,43 +180,19 @@ function illustrate(canvas) {
     draw(project);
     if (!canvas.hasAttribute('data-interactive')) return;
 
-    function overSkeleton(event) {
-      const bounds = canvas.getBoundingClientRect();
-      const scale = canvas.width / bounds.width;
-      ctx.save();
-      ctx.lineWidth = 14 * scale / 3;
-      const hit = ctx.isPointInStroke(skeletonHitPath,
-        (event.clientX - bounds.left) * scale, (event.clientY - bounds.top) * scale);
-      ctx.restore();
-      return hit;
-    }
-
     let drag;
     canvas.addEventListener('pointerdown',event=>{
       if (drag || event.button!==0 || !event.isPrimary) return;
       canvas.setPointerCapture(event.pointerId);
-      drag={id:event.pointerId, x:event.clientX, y:event.clientY, scale:PI/canvas.clientWidth, onSkeleton:overSkeleton(event)};
+      drag={id:event.pointerId, x:event.clientX, y:event.clientY, scale:PI/canvas.clientWidth};
     });
     canvas.addEventListener('pointermove',event=>{
-      if (!drag) {
-        canvas.style.cursor = overSkeleton(event) ? 'pointer' : '';
-        return;
-      }
-      if (drag.id!==event.pointerId) return;
-      if (!drag.moved && hypot(event.clientX-drag.x,event.clientY-drag.y)<5) return;
-      drag.moved=true;
-      canvas.style.cursor='';
+      if (drag?.id!==event.pointerId) return;
       turn(0,2,(event.clientX-drag.x)*drag.scale);
       turn(1,2,(event.clientY-drag.y)*drag.scale);
       drag.x=event.clientX;
       drag.y=event.clientY;
       redraw();
-    });
-    canvas.addEventListener('pointerup',event=>{
-      if (drag?.id===event.pointerId && !drag.moved && drag.onSkeleton &&
-          hypot(event.clientX-drag.x,event.clientY-drag.y)<5 && overSkeleton(event)) {
-        window.location.assign(canvas.dataset.skeletaUrl);
-      }
     });
     canvas.addEventListener('lostpointercapture',()=>{ drag=null; });
 
