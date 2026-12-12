@@ -1,3 +1,8 @@
+---
+layout: default
+title: Yusuf Berk AKÇAY
+---
+
 ## About Myself
 
 I am a third-year undergraduate student double-majoring in **Mathematics and Physics** at **Boğaziçi University**, Istanbul.
