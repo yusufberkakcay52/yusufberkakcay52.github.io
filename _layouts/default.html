@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en-US' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="stylesheet" href="{{ '/assets/portfolio.css' | relative_url }}">
+  <script defer src="{{ '/assets/portfolio.js' | relative_url }}"></script>
+</head>
+<body>
+  {% assign home = '/' | relative_url %}
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="{{ home }}">
+        <svg width="46" height="46" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+          <ellipse rx="22" ry="9"/>
+          <ellipse rx="22" ry="9" transform="rotate(60)"/>
+          <ellipse rx="22" ry="9" transform="rotate(-60)"/>
+          <circle r="3.4" fill="var(--accent)" stroke="none"/>
+        </svg>
+        Yusuf Berk Akçay
+      </a>
+      <nav>
+        <a href="{{ home }}#about-myself">About Myself</a>
+        <a href="{{ home }}#computational-projects">Computational Projects</a>
+        <a href="{{ home }}#presentationsreports">Presentations/<wbr>Reports</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    {% if page.url == '/' or page.url == '/index.html' %}
+      {% assign parts = content | split: '<h2' %}
+      <section class="intro">
+        <div class="bio"><h2{{ parts[1] }}</div>
+        <div class="diagram" aria-hidden="true"><canvas width="1500" height="1500"></canvas></div>
+      </section>
+      {% for part in parts offset:2 %}
+        <section class="catalog{% if forloop.last %} reports{% endif %}"><h2{{ part }}</section>
+      {% endfor %}
+    {% else %}
+      <article>{{ content }}</article>
+    {% endif %}
+  </main>
+</body>
+</html>
