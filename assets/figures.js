@@ -40,17 +40,18 @@ function illustrate(canvas) {
     stroke([wing(.46),[x,y],wing(-.46)],color,1.5);
   }
 
-  // For X³−Y³, the three roots lie 120° apart on the equator.
-  // F is proportional to the product of (1 − q·root) on the unit sphere.
-  // The Liouville field points along −grad log F. Normalize for legibility.
-  function liouvilleSphere(R) {
+  // On the sphere the squared norm of X³−Y³ is proportional to ∏(1 − q·root).
+  // Integrate its negative log gradient once. Only the projection changes on drag.
+  function liouvilleSphere() {
+    const R = 204;
     const angles = [0,tau/3,2*tau/3];
     const roots = angles.map(a => [cos(a),sin(a),0]);
     const sphere = (a,b) => [cos(a)*sin(b),sin(a)*sin(b),cos(b)];
-    const project = ([x,y,z]) => {
-      const u=x*cos(.23)-y*sin(.23), v=x*sin(.23)+y*cos(.23);
-      return [R*v, R*(.8*u-.6*z), .6*u+.8*z];
-    };
+    const skeleton = angles.map(a => sample(t => sphere(a+PI,t),0,PI,200));
+    const grid = [];
+    for (let i=0;i<36;i++) grid.push(sample(t=>sphere(tau*i/36,t),0,PI,96));
+    for (let i=1;i<18;i++) grid.push(sample(t=>sphere(t,PI*i/18),0,tau,192));
+
     function flow([x,y,z]) {
       let dx=0, dy=0, dz=0;
       for (const [a,b] of roots) {
@@ -62,79 +63,163 @@ function illustrate(canvas) {
       const length=hypot(dx,dy,dz);
       return [dx/length,dy/length,dz/length];
     }
-    function arc(points, front, color, width) {
-      let segment = [];
-      for (const p of points) {
-        if ((p[2]>=0) === front) segment.push(p);
-        else if (segment.length) {
-          stroke(segment,color,width);
-          segment=[];
+    const paths = [];
+    for (let row=1;row<=12;row++) {
+      const b=row*PI/13;
+      const count=3*Math.round(9*sin(b));
+      for (let j=0;j<count;j++) {
+        const a=tau*(j+.5)/count;
+        if (cos(3*a)<-.965) continue;
+        let q=sphere(a,b);
+        const path=[q];
+        for (let k=0;k<12;k++) {
+          if (roots.some(([x,y])=>q[0]*x+q[1]*y>.998)) break;
+          const v=flow(q);
+          const next=q.map((c,i)=>c+.010*v[i]);
+          const length=hypot(...next);
+          q=next.map(c=>c/length);
+          path.push(q);
         }
+        if (path.length>6) paths.push(path);
       }
-      if (segment.length) stroke(segment,color,width);
     }
-    ctx.rotate(-.31);
+
     const rim = sample(t=>[R*cos(t),R*sin(t)],0,tau,360);
     const shade = ctx.createRadialGradient(-R*.25,-R*.4,0,0,0,R);
     shade.addColorStop(0,'#fffefa');
     shade.addColorStop(.78,'#eff2f0');
     shade.addColorStop(1,'#d9e2e6');
-    stroke(rim,ink,1.6,shade);
-    for (let i=0;i<36;i++) {
-      arc(sample(t=>project(sphere(tau*i/36,t)),0,PI,240),true,'#92a8b7',.75);
-    }
-    for (let i=1;i<18;i++) {
-      arc(sample(t=>project(sphere(t,PI*i/18)),0,tau,360),true,'#92a8b7',.75);
-    }
-    // Integral curves sampled at equal angular increments on the visible hemisphere.
-    for (let row=0;row<12;row++) {
-      const b=(row+1)*PI/13;
-      const count=3*Math.round(9*sin(b));
-      for (let j=0;j<count;j++) {
-        const a=tau*(j+.5)/count;
-        let q=sphere(a,b);
-        if (project(q)[2]<.23 || cos(3*a)<-.965) continue;
-        const path=[project(q)];
-        for (let k=0;k<12;k++) {
-          if (roots.some(([x,y])=>q[0]*x+q[1]*y>.998)) break;
-          const v=flow(q);
-          const next=q.map((c,i)=>c+.010*v[i]);
-          q=next.map(c=>c/hypot(...next));
-          path.push(project(q));
+
+    function draw(project) {
+      ctx.clearRect(-250,-250,500,500);
+      stroke(rim,ink,1.6,shade);
+      function arc(points, front, color, width) {
+        ctx.beginPath();
+        let connected = false;
+        for (const [x,y,z] of points) {
+          if ((z>=0) !== front) connected = false;
+          else {
+            if (connected) ctx.lineTo(x,y);
+            else ctx.moveTo(x,y);
+            connected = true;
+          }
         }
-        if (path.length>6) arrow(path,ink,5.5);
+        ctx.strokeStyle=color;
+        ctx.lineWidth=width;
+        ctx.stroke();
+      }
+      for (const line of grid) arc(line.map(project),true,'#92a8b7',.75);
+      for (const path of paths) {
+        const depth=project(path[0])[2];
+        if (depth <= .14) continue;
+        ctx.globalAlpha=Math.min(1,(depth-.14)/.15);
+        arrow(path.map(project),ink,5.5);
+      }
+      ctx.globalAlpha=1;
+
+      // Paint the far side first, including its markers, so near ones stay visible.
+      const curves = skeleton.map(line=>line.map(project));
+      for (const front of [false,true]) {
+        const color = front ? orange : '#d58e6b';
+        ctx.setLineDash(front ? [] : [5,6]);
+        for (const curve of curves) {
+          arc(curve,front,paper,6);
+          arc(curve,front,color,front?3.8:2.5);
+          const saddle=curve[(curve.length-1)/2];
+          if ((saddle[2]>=0)===front) {
+            dot(saddle,6.5,color);
+            dot(saddle,2.7,paper);
+          }
+        }
+        for (const z of [-1,1]) {
+          const p = project([0,0,z]);
+          if ((p[2]>=0)!==front) continue;
+          dot(p,8,paper);
+          dot(p,6,color);
+        }
+        for (const root of roots) {
+          const p=project(root);
+          if ((p[2]>=0)!==front) continue;
+          dot(p,8,paper);
+          dot(p,6,front?ink:light);
+          dot(p,4,paper);
+        }
       }
     }
-    // Three meridians bisect the root sectors. The far side is dashed.
-    for (const front of [false,true]) {
-      ctx.setLineDash(front ? [] : [5,6]);
-      for (const a of angles) {
-        const meridian = t=>project(sphere(a+PI,t));
-        const curve = sample(meridian,0,PI,400);
-        arc(curve,front,paper,6);
-        arc(curve,front,front?orange:'#d58e6b',front?3.8:2.5);
-        const saddle = meridian(PI/2);
-        if ((saddle[2]>0)===front) {
-          dot(saddle,6.5,front?orange:'#d58e6b');
-          dot(saddle,2.7,paper);
-        }
+
+    // The camera axes are the screen's right, down and toward-viewer directions.
+    // Turning in screen space keeps drags intuitive even after crossing a pole.
+    let axes;
+    function turn(i,j,angle) {
+      const c=cos(angle), s=sin(angle);
+      const a=axes[i], b=axes[j];
+      axes[i]=a.map((v,k)=>c*v+s*b[k]);
+      axes[j]=b.map((v,k)=>c*v-s*a[k]);
+    }
+    function reset() {
+      const c=cos(.23), s=sin(.23);
+      axes=[[s,c,0],[.8*c,-.8*s,-.6],[.6*c,-.6*s,.8]];
+      turn(0,1,.31);
+    }
+    function project([x,y,z]) {
+      const [u,v,w]=axes;
+      return [
+        R*(u[0]*x+u[1]*y+u[2]*z),
+        R*(v[0]*x+v[1]*y+v[2]*z),
+        w[0]*x+w[1]*y+w[2]*z
+      ];
+    }
+    let frame;
+    function redraw() {
+      if (frame) return;
+      frame=requestAnimationFrame(()=>{
+        frame=null;
+        draw(project);
+      });
+    }
+    reset();
+    draw(project);
+
+    let drag;
+    canvas.addEventListener('pointerdown',event=>{
+      if (drag || event.button!==0 || !event.isPrimary) return;
+      canvas.setPointerCapture(event.pointerId);
+      drag={id:event.pointerId, x:event.clientX, y:event.clientY, scale:PI/canvas.clientWidth};
+    });
+    canvas.addEventListener('pointermove',event=>{
+      if (drag?.id!==event.pointerId) return;
+      turn(0,2,(event.clientX-drag.x)*drag.scale);
+      turn(1,2,(event.clientY-drag.y)*drag.scale);
+      drag.x=event.clientX;
+      drag.y=event.clientY;
+      redraw();
+    });
+    canvas.addEventListener('lostpointercapture',()=>{ drag=null; });
+
+    function control(direction) {
+      const step=PI/12;
+      switch (direction) {
+        case 'left': turn(0,2,-step); break;
+        case 'right': turn(0,2,step); break;
+        case 'up': turn(1,2,-step); break;
+        case 'down': turn(1,2,step); break;
+        case 'reset': reset(); break;
       }
+      redraw();
     }
-    ctx.setLineDash([]);
-    for (const z of [-1,1]) {
-      const p = project([0,0,z]);
-      dot(p,8,paper);
-      dot(p,6,z>0 ? orange : '#d58e6b');
+    for (const button of canvas.closest('figure').querySelectorAll('[data-turn]')) {
+      button.addEventListener('click',()=>control(button.dataset.turn));
     }
-    for (const root of roots) {
-      const p=project(root);
-      dot(p,8,paper);
-      dot(p,6,p[2]>0 ? ink : light);
-      dot(p,4,paper);
-    }
+    const keys = {ArrowLeft:'left', ArrowRight:'right', ArrowUp:'up', ArrowDown:'down', Home:'reset'};
+    canvas.addEventListener('keydown',event=>{
+      if (!keys[event.key] || event.altKey || event.ctrlKey || event.metaKey) return;
+      event.preventDefault();
+      control(keys[event.key]);
+    });
   }
-  if (topic==='sphere' || topic==='urdım') {
-    liouvilleSphere(topic==='sphere'?204:174);
+
+  if (topic==='sphere') {
+    liouvilleSphere();
     return;
   }
 

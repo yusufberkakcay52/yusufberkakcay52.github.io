@@ -6,9 +6,9 @@
   {% seo %}
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="16x16 32x32 48x48">
   <link rel="icon" href="{{ '/assets/trefoil.svg' | relative_url }}" type="image/svg+xml" sizes="any">
-  <link rel="stylesheet" href="{{ '/assets/portfolio.css' | relative_url }}">
-  <script defer src="{{ '/assets/portfolio.js' | relative_url }}"></script>
-  <script defer src="{{ '/assets/figures.js' | relative_url }}"></script>
+  <link rel="stylesheet" href="{{ '/assets/portfolio.css' | relative_url }}?v={{ site.github.build_revision }}">
+  <script defer src="{{ '/assets/portfolio.js' | relative_url }}?v={{ site.github.build_revision }}"></script>
+  <script defer src="{{ '/assets/figures.js' | relative_url }}?v={{ site.github.build_revision }}"></script>
 </head>
 <body>
   {% assign home = '/' | relative_url %}
@@ -38,7 +38,7 @@
       {% assign parts = content | split: '<h2' %}
       <section class="intro">
         <div class="bio"><h2{{ parts[1] }}</div>
-        <div class="diagram"><canvas data-topic="sphere" width="1500" height="1500" role="img" aria-label="Liouville vector field on the three-punctured sphere. Orange arcs form the skeleton, joining the poles through three saddles."></canvas></div>
+        {% include liouville-sphere.html %}
       </section>
       {% for part in parts offset:2 %}
         <section class="catalog{% if forloop.last %} reports{% endif %}"><h2{{ part }}</section>

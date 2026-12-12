@@ -21,7 +21,11 @@ layout: default
       <h1>{{ page.title | escape }}</h1>
       {{ content }}
     </div>
-    <canvas class="figure" data-topic="{{ page.topic }}" width="1500" height="1200" aria-hidden="true"></canvas>
+    {% if page.topic == 'urdım' %}
+      {% include liouville-sphere.html %}
+    {% else %}
+      <canvas class="figure" data-topic="{{ page.topic }}" width="1500" height="1200" aria-hidden="true"></canvas>
+    {% endif %}
   </div>
   <section class="resources">
     <h2>Materials</h2>

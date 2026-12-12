@@ -1,5 +1,4 @@
-const canvas = document.querySelector('.diagram canvas');
-if (canvas) {
+if (document.querySelector('.intro')) {
   const links = [...document.querySelectorAll('nav a')];
   const headings = links.map(link => document.querySelector(link.hash));
   function markSection() {
