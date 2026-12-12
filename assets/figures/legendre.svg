@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Georgia, Times New Roman, serif">
+  <title>A tangent with slope p touches f at x. Its vertical intercept is −f*(p), the negative Legendre transform.</title>
+  <defs><pattern id="wedge" width="7" height="7" patternTransform="rotate(35)" patternUnits="userSpaceOnUse"><path d="M0 0V7" stroke="#356582" stroke-width="1.6" opacity=".5"/></pattern></defs>
+  <path d="M27 247 453 247" stroke="#879eaa" stroke-width="1.4"/>
+  <path d="M445.8 243.52 453 247 445.8 250.48Z" stroke="#879eaa" stroke-width="1.1" fill="#879eaa"/>
+  <text x="466" y="253" text-anchor="middle" font-size="23" fill="#16364e" font-style="italic">x</text>
+  <path d="M175 363 175 25" stroke="#879eaa" stroke-width="1.45"/>
+  <path d="M171.09 33.1 175 25 178.91 33.1Z" stroke="#879eaa" stroke-width="1.1" fill="#879eaa"/>
+  <path d="M35.76 167.63 C39.52 171.75 43.28 176.04 47.04 179.98 50.81 183.92 54.57 187.68 58.33 191.28 62.09 194.87 65.85 198.29 69.61 201.53 73.37 204.78 77.13 207.85 80.89 210.75 84.66 213.65 88.42 216.37 92.18 218.92 95.94 221.47 99.7 223.85 103.46 226.05 107.22 228.25 110.98 230.28 114.75 232.14 118.51 233.99 122.27 235.68 126.03 237.18 129.79 238.69 133.55 240.03 137.31 241.19 141.07 242.35 144.84 243.33 148.6 244.15 152.36 244.96 156.12 245.6 159.88 246.06 163.64 246.53 167.4 246.82 171.16 246.94 174.93 247.06 178.69 247 182.45 246.77 186.21 246.54 189.97 246.14 193.73 245.56 197.49 244.99 201.25 244.24 205.02 243.31 208.78 242.39 212.54 241.29 216.3 240.02 220.06 238.75 223.82 237.3 227.58 235.68 231.34 234.06 235.11 232.27 238.87 230.3 242.63 228.33 246.39 226.19 250.15 223.88 253.91 221.57 257.67 219.08 261.43 216.42 265.2 213.75 268.96 210.92 272.72 207.91 276.48 204.9 280.24 201.72 284 198.36 287.76 195 291.52 191.47 295.29 187.77 299.05 184.07 302.81 180.19 306.57 176.14 310.33 172.08 314.09 167.86 317.85 163.46 321.62 159.06 325.38 154.49 329.14 149.74 332.9 144.99 336.66 140.07 340.42 134.98 344.18 129.89 347.94 124.62 351.7 119.18 355.47 113.74 359.23 108.12 362.99 102.33 366.75 96.54 370.51 90.58 374.27 84.44 378.03 78.31 381.79 72 385.56 65.51 389.32 59.03 393.08 52.2 396.84 45.54" stroke="#16364e" stroke-width="3"/>
+  <path d="M175 336.06 322.5 336.06 322.5 157.94Z" fill="url(#wedge)"/>
+  <path d="M175 336.06 322.5 336.06 322.5 157.94" stroke="#356582" stroke-width="1.4" stroke-dasharray="5 5"/>
+  <path d="M151.4 364.56 408.64 53.91" stroke="#c05020" stroke-width="3.3"/>
+  <circle cx="322.5" cy="157.94" r="7" stroke="#faf9f5" stroke-width="1.4" fill="#c05020"/>
+  <circle cx="175" cy="336.06" r="6" stroke="#faf9f5" stroke-width="1.4" fill="#c05020"/>
+  <text x="359.5" y="169.94" text-anchor="middle" font-size="25" fill="#16364e" font-style="italic">f(x)</text>
+  <text x="76" y="128" text-anchor="middle" font-size="30" fill="#16364e" font-style="italic">f</text>
+  <text x="113" y="342" text-anchor="middle" font-size="24" fill="#c05020" font-style="italic">−f*(p)</text>
+  <text x="254" y="202" text-anchor="middle" font-size="26" fill="#c05020" font-style="italic">p</text>
+  <text x="340.5" y="275" text-anchor="middle" font-size="21" fill="#16364e" font-style="italic">x</text>
+  <path d="M322.5 242 322.5 252" stroke="#16364e" stroke-width="2"/>
+</svg>

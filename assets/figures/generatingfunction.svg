@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Georgia, Times New Roman, serif">
+  <title>A canonical shear Q = x + p, P = p maps a unit square to a parallelogram of the same area.</title>
+  <defs><pattern id="area" width="8" height="8" patternTransform="rotate(35)" patternUnits="userSpaceOnUse"><path d="M0 0V8" stroke="#16776f" stroke-width="1.6" opacity=".5"/></pattern></defs>
+  <path d="M29 265 169 265" stroke="#879eaa" stroke-width="1.8"/>
+  <path d="M160.9 261.09 169 265 160.9 268.91Z" stroke="#879eaa" stroke-width="1.1" fill="#879eaa"/>
+  <path d="M47 284 47 97" stroke="#879eaa" stroke-width="1.8"/>
+  <path d="M43.09 105.1 47 97 50.91 105.1Z" stroke="#879eaa" stroke-width="1.1" fill="#879eaa"/>
+  <text x="165" y="293" text-anchor="middle" font-size="25" fill="#16364e" font-style="italic">x</text>
+  <text x="37" y="86" text-anchor="middle" font-size="25" fill="#16364e" font-style="italic">p</text>
+  <path d="M47 265 151 265 151 161 47 161Z" stroke="#16364e" stroke-width="2.6" fill="url(#area)"/>
+  <circle cx="67.8" cy="244.2" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="67.8" cy="223.4" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="67.8" cy="202.6" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="67.8" cy="181.8" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="88.6" cy="244.2" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="88.6" cy="223.4" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="88.6" cy="202.6" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="88.6" cy="181.8" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="109.4" cy="244.2" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="109.4" cy="223.4" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="109.4" cy="202.6" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="109.4" cy="181.8" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="130.2" cy="244.2" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="130.2" cy="223.4" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="130.2" cy="202.6" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="130.2" cy="181.8" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <path d="M151 161 47 161" stroke="#c05020" stroke-width="3.6"/>
+  <circle cx="47" cy="265" r="5.5" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="151" cy="265" r="5.5" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="151" cy="161" r="5.5" stroke="#faf9f5" stroke-width="1.4" fill="#c05020"/>
+  <circle cx="47" cy="161" r="5.5" stroke="#faf9f5" stroke-width="1.4" fill="#c05020"/>
+  <path d="M227 265 471 265" stroke="#879eaa" stroke-width="1.8"/>
+  <path d="M462.9 261.09 471 265 462.9 268.91Z" stroke="#879eaa" stroke-width="1.1" fill="#879eaa"/>
+  <path d="M245 284 245 97" stroke="#879eaa" stroke-width="1.8"/>
+  <path d="M241.09 105.1 245 97 248.91 105.1Z" stroke="#879eaa" stroke-width="1.1" fill="#879eaa"/>
+  <text x="467" y="293" text-anchor="middle" font-size="25" fill="#16364e" font-style="italic">Q</text>
+  <text x="235" y="86" text-anchor="middle" font-size="25" fill="#16364e" font-style="italic">P</text>
+  <path d="M245 265 349 265 453 161 349 161Z" stroke="#16364e" stroke-width="2.6" fill="url(#area)"/>
+  <circle cx="286.6" cy="244.2" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="307.4" cy="223.4" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="328.2" cy="202.6" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="349" cy="181.8" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="307.4" cy="244.2" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="328.2" cy="223.4" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="349" cy="202.6" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="369.8" cy="181.8" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="328.2" cy="244.2" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="349" cy="223.4" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="369.8" cy="202.6" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="390.6" cy="181.8" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="349" cy="244.2" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="369.8" cy="223.4" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="390.6" cy="202.6" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="411.4" cy="181.8" r="2.55" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <path d="M453 161 349 161" stroke="#c05020" stroke-width="3.6"/>
+  <circle cx="245" cy="265" r="5.5" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="349" cy="265" r="5.5" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="453" cy="161" r="5.5" stroke="#faf9f5" stroke-width="1.4" fill="#c05020"/>
+  <circle cx="349" cy="161" r="5.5" stroke="#faf9f5" stroke-width="1.4" fill="#c05020"/>
+  <path d="M174 211 222 211" stroke="#c05020" stroke-width="2.7"/>
+  <path d="M212.1 206.22 222 211 212.1 215.78Z" stroke="#c05020" stroke-width="1.1" fill="#c05020"/>
+  <path d="M245 161 349 161" stroke="#c05020" stroke-width="1.4" stroke-dasharray="4 5"/>
+  <path d="M254 145Q297 101 340 145" stroke="#c05020" stroke-width="1.8"/>
+  <path d="M336.54 136.69 340 145 331.34 142.54Z" stroke="#c05020" stroke-width="1.1" fill="#c05020"/>
+  <text x="250" y="361" text-anchor="middle" font-size="26" fill="#16364e" font-style="italic">ad − bc = 1</text>
+</svg>

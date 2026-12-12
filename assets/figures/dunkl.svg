@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Georgia, Times New Roman, serif">
+  <title>Reflections of a localized packet in the two coordinate axes. The Dunkl operators compare a function at (x, y) with its values at (−x, y) and (x, −y).</title>
+  <path d="M31 200 465 200" stroke="#879eaa" stroke-width="1.25"/>
+  <path d="M456.9 196.09 465 200 456.9 203.91Z" stroke="#879eaa" stroke-width="1.1" fill="#879eaa"/>
+  <path d="M250 373 250 20" stroke="#879eaa" stroke-width="1.25"/>
+  <path d="M246.09 28.1 250 20 253.91 28.1Z" stroke="#879eaa" stroke-width="1.1" fill="#879eaa"/>
+  <text x="479" y="207" text-anchor="middle" font-size="25" fill="#16364e" font-style="italic">x</text>
+  <text x="270" y="28" text-anchor="middle" font-size="25" fill="#16364e" font-style="italic">y</text>
+  <g transform="translate(357 121) rotate(-31)">
+  <ellipse cx="0" cy="0" rx="96" ry="44" stroke="#c05020" stroke-width="1.35" fill="#c05020" fill-opacity="0.040"/>
+  <ellipse cx="0" cy="0" rx="84" ry="38.5" stroke="#c05020" stroke-width="1.35" fill="#c05020" fill-opacity="0.052"/>
+  <ellipse cx="0" cy="0" rx="72" ry="33" stroke="#c05020" stroke-width="1.35" fill="#c05020" fill-opacity="0.064"/>
+  <ellipse cx="0" cy="0" rx="60" ry="27.5" stroke="#c05020" stroke-width="1.35" fill="#c05020" fill-opacity="0.076"/>
+  <ellipse cx="0" cy="0" rx="48" ry="22" stroke="#c05020" stroke-width="1.35" fill="#c05020" fill-opacity="0.088"/>
+  <ellipse cx="0" cy="0" rx="36" ry="16.5" stroke="#c05020" stroke-width="1.35" fill="#c05020" fill-opacity="0.100"/>
+  <ellipse cx="0" cy="0" rx="24" ry="11" stroke="#c05020" stroke-width="1.35" fill="#c05020" fill-opacity="0.112"/>
+  <ellipse cx="0" cy="0" rx="12" ry="5.5" stroke="#c05020" stroke-width="1.35" fill="#c05020" fill-opacity="0.124"/>
+  <circle cx="0" cy="0" r="6" stroke="#faf9f5" stroke-width="1.4" fill="#c05020"/>
+  </g>
+  <g transform="translate(143 121) rotate(31)">
+  <ellipse cx="0" cy="0" rx="96" ry="44" stroke="#16364e" stroke-width="1.35" fill="#16364e" fill-opacity="0.040"/>
+  <ellipse cx="0" cy="0" rx="84" ry="38.5" stroke="#16364e" stroke-width="1.35" fill="#16364e" fill-opacity="0.052"/>
+  <ellipse cx="0" cy="0" rx="72" ry="33" stroke="#16364e" stroke-width="1.35" fill="#16364e" fill-opacity="0.064"/>
+  <ellipse cx="0" cy="0" rx="60" ry="27.5" stroke="#16364e" stroke-width="1.35" fill="#16364e" fill-opacity="0.076"/>
+  <ellipse cx="0" cy="0" rx="48" ry="22" stroke="#16364e" stroke-width="1.35" fill="#16364e" fill-opacity="0.088"/>
+  <ellipse cx="0" cy="0" rx="36" ry="16.5" stroke="#16364e" stroke-width="1.35" fill="#16364e" fill-opacity="0.100"/>
+  <ellipse cx="0" cy="0" rx="24" ry="11" stroke="#16364e" stroke-width="1.35" fill="#16364e" fill-opacity="0.112"/>
+  <ellipse cx="0" cy="0" rx="12" ry="5.5" stroke="#16364e" stroke-width="1.35" fill="#16364e" fill-opacity="0.124"/>
+  <circle cx="0" cy="0" r="6" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  </g>
+  <g transform="translate(357 279) rotate(31)">
+  <ellipse cx="0" cy="0" rx="96" ry="44" stroke="#16364e" stroke-width="1.35" fill="#16364e" fill-opacity="0.040"/>
+  <ellipse cx="0" cy="0" rx="84" ry="38.5" stroke="#16364e" stroke-width="1.35" fill="#16364e" fill-opacity="0.052"/>
+  <ellipse cx="0" cy="0" rx="72" ry="33" stroke="#16364e" stroke-width="1.35" fill="#16364e" fill-opacity="0.064"/>
+  <ellipse cx="0" cy="0" rx="60" ry="27.5" stroke="#16364e" stroke-width="1.35" fill="#16364e" fill-opacity="0.076"/>
+  <ellipse cx="0" cy="0" rx="48" ry="22" stroke="#16364e" stroke-width="1.35" fill="#16364e" fill-opacity="0.088"/>
+  <ellipse cx="0" cy="0" rx="36" ry="16.5" stroke="#16364e" stroke-width="1.35" fill="#16364e" fill-opacity="0.100"/>
+  <ellipse cx="0" cy="0" rx="24" ry="11" stroke="#16364e" stroke-width="1.35" fill="#16364e" fill-opacity="0.112"/>
+  <ellipse cx="0" cy="0" rx="12" ry="5.5" stroke="#16364e" stroke-width="1.35" fill="#16364e" fill-opacity="0.124"/>
+  <circle cx="0" cy="0" r="6" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  </g>
+  <g transform="translate(143 279) rotate(-31)">
+  <ellipse cx="0" cy="0" rx="96" ry="44" stroke="#16776f" stroke-width="1.35" fill="#16776f" fill-opacity="0.040"/>
+  <ellipse cx="0" cy="0" rx="84" ry="38.5" stroke="#16776f" stroke-width="1.35" fill="#16776f" fill-opacity="0.052"/>
+  <ellipse cx="0" cy="0" rx="72" ry="33" stroke="#16776f" stroke-width="1.35" fill="#16776f" fill-opacity="0.064"/>
+  <ellipse cx="0" cy="0" rx="60" ry="27.5" stroke="#16776f" stroke-width="1.35" fill="#16776f" fill-opacity="0.076"/>
+  <ellipse cx="0" cy="0" rx="48" ry="22" stroke="#16776f" stroke-width="1.35" fill="#16776f" fill-opacity="0.088"/>
+  <ellipse cx="0" cy="0" rx="36" ry="16.5" stroke="#16776f" stroke-width="1.35" fill="#16776f" fill-opacity="0.100"/>
+  <ellipse cx="0" cy="0" rx="24" ry="11" stroke="#16776f" stroke-width="1.35" fill="#16776f" fill-opacity="0.112"/>
+  <ellipse cx="0" cy="0" rx="12" ry="5.5" stroke="#16776f" stroke-width="1.35" fill="#16776f" fill-opacity="0.124"/>
+  <circle cx="0" cy="0" r="6" stroke="#faf9f5" stroke-width="1.4" fill="#16776f"/>
+  </g>
+  <path d="M350 108Q250 31 150 108" stroke="#c05020" stroke-width="2.3"/>
+  <path d="M160.83 106.08 150 108 155.23 98.32Z" stroke="#c05020" stroke-width="1.1" fill="#c05020"/>
+  <path d="M347 129Q272 200 347 271" stroke="#c05020" stroke-width="2.3"/>
+  <path d="M343.38 260.61 347 271 336.61 267.38Z" stroke="#c05020" stroke-width="1.1" fill="#c05020"/>
+  <circle cx="250" cy="59" r="21" fill="#faf9f5"/>
+  <text x="250" y="66" text-anchor="middle" font-size="25" fill="#c05020" font-style="italic">Rₓ</text>
+  <circle cx="302" cy="200" r="21" fill="#faf9f5"/>
+  <text x="302" y="207" text-anchor="middle" font-size="25" fill="#c05020" font-style="italic">Rᵧ</text>
+  <text x="310" y="42" text-anchor="middle" font-size="23" fill="#c05020" font-style="italic">(x, y)</text>
+  <text x="180" y="42" text-anchor="middle" font-size="23" fill="#16364e" font-style="italic">(−x, y)</text>
+  <text x="315" y="376" text-anchor="middle" font-size="23" fill="#16364e" font-style="italic">(x, −y)</text>
+</svg>

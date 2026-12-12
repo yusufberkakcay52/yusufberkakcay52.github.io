@@ -190,7 +190,7 @@ article { overflow-wrap: anywhere; margin: auto; max-width: 1140px }
 .summary p { font-size: clamp(17px, 1.35vw, 19px); text-wrap: pretty }
 .summary p:last-child { margin: 0 }
 .summary p a { color: var(--accent) }
-.figure { align-self: center }
+.figure { display: block; width: 100%; height: auto; min-width: 0; align-self: center }
 .resources { border-top: 1px solid var(--rule); padding: 32px 0 42px }
 .resources h2 { font-size: 36px; margin-bottom: 22px }
 .resource {
@@ -228,7 +228,7 @@ footer small { margin: 0 0 8px }
 footer a:last-child { text-align: right }
 @media(max-width: 860px) {
   .overview { grid-template-columns: 1fr; gap: 20px; padding: 32px 0 20px }
-  .figure { max-width: 370px; margin: 0 auto }
+  .figure { max-width: 440px; margin: 0 auto }
   .summary h1 { margin-top: 21px; font-size: clamp(36px, 9.6vw, 54px) }
   .summary h1::after { margin-top: 16px }
   .resource { font-size: 21px; gap: 14px; padding: 18px }
@@ -238,7 +238,6 @@ footer a:last-child { text-align: right }
   .resource { grid-template-columns: auto 1fr }
   .resource > svg { width: 26px }
   .action { grid-column: 1/-1 }
-  .figure { width: min(82%, 300px) }
   .resources h2 { font-size: 31px }
   footer a { font-size: 18px }
 }

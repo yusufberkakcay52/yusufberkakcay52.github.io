@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Georgia, Times New Roman, serif">
+  <title>Isospectral evolution for the Boussinesq Lax pair. Evolving by U and then applying L(t) gives the same result as applying L(0) and then evolving. The eigenvalue λ stays fixed.</title>
+  <path d="M151 78 349 78" stroke="#16776f" stroke-width="2.5"/>
+  <path d="M339.1 73.22 349 78 339.1 82.78Z" stroke="#16776f" stroke-width="1.1" fill="#16776f"/>
+  <text x="250" y="66" text-anchor="middle" font-size="24" fill="#16776f" font-style="italic">U(t)</text>
+  <path d="M151 275 349 275" stroke="#16776f" stroke-width="2.5"/>
+  <path d="M339.1 270.22 349 275 339.1 279.78Z" stroke="#16776f" stroke-width="1.1" fill="#16776f"/>
+  <text x="250" y="263" text-anchor="middle" font-size="24" fill="#16776f" font-style="italic">U(t)</text>
+  <path d="M92 137 92 215" stroke="#16364e" stroke-width="2.4"/>
+  <path d="M96.78 205.1 92 215 87.22 205.1Z" stroke="#16364e" stroke-width="1.1" fill="#16364e"/>
+  <text x="128" y="183" text-anchor="middle" font-size="23" fill="#16364e" font-style="italic">L(0)</text>
+  <circle cx="92" cy="78" r="51" stroke="#16364e" stroke-width="1.7" fill="#daeae7"/>
+  <text x="92" y="86" text-anchor="middle" font-size="25" fill="#16364e" font-style="italic">ψ₀</text>
+  <circle cx="92" cy="275" r="51" stroke="#16364e" stroke-width="1.7" fill="#daeae7"/>
+  <text x="92" y="283" text-anchor="middle" font-size="25" fill="#16364e" font-style="italic">λψ₀</text>
+  <path d="M408 137 408 215" stroke="#c05020" stroke-width="2.4"/>
+  <path d="M412.78 205.1 408 215 403.22 205.1Z" stroke="#c05020" stroke-width="1.1" fill="#c05020"/>
+  <text x="372" y="183" text-anchor="middle" font-size="23" fill="#c05020" font-style="italic">L(t)</text>
+  <circle cx="408" cy="78" r="51" stroke="#c05020" stroke-width="1.7" fill="#f8e5d7"/>
+  <text x="408" y="86" text-anchor="middle" font-size="25" fill="#c05020" font-style="italic">ψ(t)</text>
+  <circle cx="408" cy="275" r="51" stroke="#c05020" stroke-width="1.7" fill="#f8e5d7"/>
+  <text x="408" y="283" text-anchor="middle" font-size="25" fill="#c05020" font-style="italic">λψ(t)</text>
+  <text x="250" y="184" text-anchor="middle" font-size="24" fill="#16364e" font-style="italic">λ(t) = λ(0)</text>
+  <text x="250" y="373" text-anchor="middle" font-size="27" fill="#16364e" font-style="italic">L = ∂ₓ³ + u ∂ₓ + w</text>
+</svg>

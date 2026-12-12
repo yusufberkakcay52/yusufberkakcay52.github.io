@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Georgia, Times New Roman, serif">
+  <title>Two Calogero–Moser particles approach and separate without crossing. For q₁ = −q₂ = √(1 + t²) and coupling g = 2, the coordinate G₂ = (q₁ − q₂)(p₁ − p₂) grows linearly as 4t.</title>
+  <defs><radialGradient id="copper" cx=".3" cy=".25" r=".76"><stop stop-color="#fffdf6"/><stop offset=".35" stop-color="#ec8955"/><stop offset="1" stop-color="#9a370e"/></radialGradient></defs>
+  <defs><radialGradient id="steel" cx=".3" cy=".25" r=".76"><stop stop-color="#fffdf6"/><stop offset=".35" stop-color="#688fa9"/><stop offset="1" stop-color="#0d2d47"/></radialGradient></defs>
+  <path d="M28 128 452 128" stroke="#879eaa" stroke-width="1.4"/>
+  <path d="M444.8 124.52 452 128 444.8 131.48Z" stroke="#879eaa" stroke-width="1.1" fill="#879eaa"/>
+  <text x="465" y="134" text-anchor="middle" font-size="23" fill="#16364e" font-style="italic">t</text>
+  <path d="M28 307 452 307" stroke="#879eaa" stroke-width="1.4"/>
+  <path d="M444.8 303.52 452 307 444.8 310.48Z" stroke="#879eaa" stroke-width="1.1" fill="#879eaa"/>
+  <text x="465" y="313" text-anchor="middle" font-size="23" fill="#16364e" font-style="italic">t</text>
+  <path d="M56.5 37 56.5 350.75" stroke="#cbd5d8" stroke-width="1" stroke-dasharray="3 6"/>
+  <path d="M107.5 60.69 107.5 338.25" stroke="#cbd5d8" stroke-width="1" stroke-dasharray="3 6"/>
+  <path d="M158.5 82.93 158.5 325.75" stroke="#cbd5d8" stroke-width="1" stroke-dasharray="3 6"/>
+  <path d="M235 103 235 307" stroke="#cbd5d8" stroke-width="1" stroke-dasharray="3 6"/>
+  <path d="M311.5 82.93 311.5 288.25" stroke="#879eaa" stroke-width="1.35" stroke-dasharray="3 6"/>
+  <path d="M362.5 60.69 362.5 275.75" stroke="#cbd5d8" stroke-width="1" stroke-dasharray="3 6"/>
+  <path d="M413.5 37 413.5 263.25" stroke="#cbd5d8" stroke-width="1" stroke-dasharray="3 6"/>
+  <path d="M36.1 27.35 C42.73 30.48 49.36 33.63 55.99 36.76 62.62 39.88 69.25 43 75.88 46.09 82.51 49.18 89.14 52.27 95.77 55.32 102.4 58.36 109.03 61.4 115.66 64.38 122.29 67.37 128.92 70.33 135.55 73.21 142.18 76.1 148.81 78.96 155.44 81.68 162.07 84.39 168.7 87.09 175.33 89.52 181.96 91.96 188.59 94.35 195.22 96.29 201.85 98.24 208.48 100.05 215.11 101.17 221.74 102.28 228.37 103 235 103 241.63 103 248.26 102.28 254.89 101.17 261.52 100.05 268.15 98.24 274.78 96.29 281.41 94.35 288.04 91.96 294.67 89.52 301.3 87.09 307.93 84.39 314.56 81.68 321.19 78.96 327.82 76.1 334.45 73.21 341.08 70.33 347.71 67.37 354.34 64.38 360.97 61.4 367.6 58.36 374.23 55.32 380.86 52.27 387.49 49.18 394.12 46.09 400.75 43 407.38 39.88 414.01 36.76 420.64 33.63 427.27 30.48 433.9 27.35" stroke="#c05020" stroke-width="3.1"/>
+  <circle cx="56.5" cy="37" r="4.9" stroke="#faf9f5" stroke-width="1.4" fill="#c05020"/>
+  <circle cx="107.5" cy="60.69" r="4.9" stroke="#faf9f5" stroke-width="1.4" fill="#c05020"/>
+  <circle cx="158.5" cy="82.93" r="4.9" stroke="#faf9f5" stroke-width="1.4" fill="#c05020"/>
+  <circle cx="235" cy="103" r="4.9" stroke="#faf9f5" stroke-width="1.4" fill="#c05020"/>
+  <circle cx="311.5" cy="82.93" r="13" stroke="#faf9f5" stroke-width="2" fill="url(#copper)"/>
+  <circle cx="362.5" cy="60.69" r="4.9" stroke="#faf9f5" stroke-width="1.4" fill="#c05020"/>
+  <circle cx="413.5" cy="37" r="4.9" stroke="#faf9f5" stroke-width="1.4" fill="#c05020"/>
+  <path d="M125.86 63.73 133 72.1 122.01 72.49Z" stroke="#c05020" stroke-width="1.1" fill="#c05020"/>
+  <path d="M377 48.78 388 48.94 381.03 57.46Z" stroke="#c05020" stroke-width="1.1" fill="#c05020"/>
+  <text x="458" y="41" text-anchor="middle" font-size="28" fill="#c05020" font-style="italic">q₁</text>
+  <path d="M36.1 228.65 C42.73 225.52 49.36 222.37 55.99 219.24 62.62 216.12 69.25 213 75.88 209.91 82.51 206.82 89.14 203.73 95.77 200.68 102.4 197.64 109.03 194.6 115.66 191.62 122.29 188.63 128.92 185.67 135.55 182.79 142.18 179.9 148.81 177.04 155.44 174.32 162.07 171.61 168.7 168.91 175.33 166.48 181.96 164.04 188.59 161.65 195.22 159.71 201.85 157.76 208.48 155.95 215.11 154.83 221.74 153.72 228.37 153 235 153 241.63 153 248.26 153.72 254.89 154.83 261.52 155.95 268.15 157.76 274.78 159.71 281.41 161.65 288.04 164.04 294.67 166.48 301.3 168.91 307.93 171.61 314.56 174.32 321.19 177.04 327.82 179.9 334.45 182.79 341.08 185.67 347.71 188.63 354.34 191.62 360.97 194.6 367.6 197.64 374.23 200.68 380.86 203.73 387.49 206.82 394.12 209.91 400.75 213 407.38 216.12 414.01 219.24 420.64 222.37 427.27 225.52 433.9 228.65" stroke="#16364e" stroke-width="3.1"/>
+  <circle cx="56.5" cy="219" r="4.9" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="107.5" cy="195.31" r="4.9" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="158.5" cy="173.07" r="4.9" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="235" cy="153" r="4.9" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="311.5" cy="173.07" r="13" stroke="#faf9f5" stroke-width="2" fill="url(#steel)"/>
+  <circle cx="362.5" cy="195.31" r="4.9" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <circle cx="413.5" cy="219" r="4.9" stroke="#faf9f5" stroke-width="1.4" fill="#16364e"/>
+  <path d="M122.01 183.51 133 183.9 125.86 192.27Z" stroke="#16364e" stroke-width="1.1" fill="#16364e"/>
+  <path d="M381.03 198.54 388 207.06 377 207.22Z" stroke="#16364e" stroke-width="1.1" fill="#16364e"/>
+  <text x="458" y="228" text-anchor="middle" font-size="28" fill="#16364e" font-style="italic">q₂</text>
+  <path d="M36.1 355.75 433.9 258.25" stroke="#16776f" stroke-width="3.2"/>
+  <circle cx="56.5" cy="350.75" r="4.7" stroke="#faf9f5" stroke-width="1.4" fill="#16776f"/>
+  <circle cx="107.5" cy="338.25" r="4.7" stroke="#faf9f5" stroke-width="1.4" fill="#16776f"/>
+  <circle cx="158.5" cy="325.75" r="4.7" stroke="#faf9f5" stroke-width="1.4" fill="#16776f"/>
+  <circle cx="235" cy="307" r="4.7" stroke="#faf9f5" stroke-width="1.4" fill="#16776f"/>
+  <circle cx="311.5" cy="288.25" r="8" stroke="#faf9f5" stroke-width="1.4" fill="#16776f"/>
+  <circle cx="362.5" cy="275.75" r="4.7" stroke="#faf9f5" stroke-width="1.4" fill="#16776f"/>
+  <circle cx="413.5" cy="263.25" r="4.7" stroke="#faf9f5" stroke-width="1.4" fill="#16776f"/>
+  <text x="108" y="111" text-anchor="middle" font-size="22" fill="#16364e" font-style="italic" stroke="#faf9f5" stroke-width="5" paint-order="stroke">g = 2</text>
+  <text x="111" y="284" text-anchor="middle" font-size="25" fill="#16776f" font-style="italic" stroke="#faf9f5" stroke-width="5" paint-order="stroke">G₂(t) = 4t</text>
+  <text x="265" y="386" text-anchor="middle" font-size="24" fill="#16364e" font-style="italic">G₂ = (q₁ − q₂)(p₁ − p₂)</text>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Georgia, Times New Roman, serif">
+  <title>The on-shell N = 4 Yang–Mills multiplet. Four supersymmetry generators connect helicity sectors with 1, 4, 6, 4 and 1 states.</title>
+  <path d="M248 49 168.5 125" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M248 49 221.5 125" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M248 49 274.5 125" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M248 49 327.5 125" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M168.5 125 115.5 201" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M221.5 125 115.5 201" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M168.5 125 168.5 201" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M274.5 125 168.5 201" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M168.5 125 221.5 201" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M327.5 125 221.5 201" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M221.5 125 274.5 201" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M274.5 125 274.5 201" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M221.5 125 327.5 201" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M327.5 125 327.5 201" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M274.5 125 380.5 201" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M327.5 125 380.5 201" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M115.5 201 168.5 277" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M168.5 201 168.5 277" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M274.5 201 168.5 277" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M115.5 201 221.5 277" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M221.5 201 221.5 277" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M327.5 201 221.5 277" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M168.5 201 274.5 277" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M221.5 201 274.5 277" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M380.5 201 274.5 277" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M274.5 201 327.5 277" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M327.5 201 327.5 277" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M380.5 201 327.5 277" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M168.5 277 248 353" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M221.5 277 248 353" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M274.5 277 248 353" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M327.5 277 248 353" stroke="#356582" stroke-width="1.5" stroke-opacity=".65"/>
+  <path d="M248 49 168.5 125" stroke="#c05020" stroke-width="3.5"/>
+  <path d="M168.5 125 115.5 201" stroke="#c05020" stroke-width="3.5"/>
+  <path d="M115.5 201 168.5 277" stroke="#c05020" stroke-width="3.5"/>
+  <path d="M168.5 277 248 353" stroke="#c05020" stroke-width="3.5"/>
+  <text x="447" y="57" text-anchor="middle" font-size="27" fill="#c05020" font-style="italic">g⁺</text>
+  <text x="49" y="56" text-anchor="middle" font-size="22" fill="#16364e">+1</text>
+  <circle cx="248" cy="49" r="12" stroke="#c05020" stroke-width="2" fill="#faf9f5"/>
+  <circle cx="248" cy="49" r="8" fill="#c05020"/>
+  <text x="447" y="133" text-anchor="middle" font-size="27" fill="#16364e" font-style="italic">ψ</text>
+  <text x="49" y="132" text-anchor="middle" font-size="22" fill="#16364e">+½</text>
+  <circle cx="168.5" cy="125" r="12" stroke="#16364e" stroke-width="2" fill="#faf9f5"/>
+  <circle cx="168.5" cy="125" r="8" fill="#16364e"/>
+  <circle cx="221.5" cy="125" r="12" stroke="#16364e" stroke-width="2" fill="#faf9f5"/>
+  <circle cx="221.5" cy="125" r="8" fill="#16364e"/>
+  <circle cx="274.5" cy="125" r="12" stroke="#16364e" stroke-width="2" fill="#faf9f5"/>
+  <circle cx="274.5" cy="125" r="8" fill="#16364e"/>
+  <circle cx="327.5" cy="125" r="12" stroke="#16364e" stroke-width="2" fill="#faf9f5"/>
+  <circle cx="327.5" cy="125" r="8" fill="#16364e"/>
+  <text x="447" y="209" text-anchor="middle" font-size="27" fill="#16776f" font-style="italic">ϕ</text>
+  <text x="49" y="208" text-anchor="middle" font-size="22" fill="#16364e">0</text>
+  <circle cx="115.5" cy="201" r="12" stroke="#16776f" stroke-width="2" fill="#faf9f5"/>
+  <circle cx="115.5" cy="201" r="8" fill="#16776f"/>
+  <circle cx="168.5" cy="201" r="12" stroke="#16776f" stroke-width="2" fill="#faf9f5"/>
+  <circle cx="168.5" cy="201" r="8" fill="#16776f"/>
+  <circle cx="221.5" cy="201" r="12" stroke="#16776f" stroke-width="2" fill="#faf9f5"/>
+  <circle cx="221.5" cy="201" r="8" fill="#16776f"/>
+  <circle cx="274.5" cy="201" r="12" stroke="#16776f" stroke-width="2" fill="#faf9f5"/>
+  <circle cx="274.5" cy="201" r="8" fill="#16776f"/>
+  <circle cx="327.5" cy="201" r="12" stroke="#16776f" stroke-width="2" fill="#faf9f5"/>
+  <circle cx="327.5" cy="201" r="8" fill="#16776f"/>
+  <circle cx="380.5" cy="201" r="12" stroke="#16776f" stroke-width="2" fill="#faf9f5"/>
+  <circle cx="380.5" cy="201" r="8" fill="#16776f"/>
+  <text x="447" y="285" text-anchor="middle" font-size="27" fill="#16364e" font-style="italic">ψ̄</text>
+  <text x="49" y="284" text-anchor="middle" font-size="22" fill="#16364e">−½</text>
+  <circle cx="168.5" cy="277" r="12" stroke="#16364e" stroke-width="2" fill="#faf9f5"/>
+  <circle cx="168.5" cy="277" r="8" fill="#16364e"/>
+  <circle cx="221.5" cy="277" r="12" stroke="#16364e" stroke-width="2" fill="#faf9f5"/>
+  <circle cx="221.5" cy="277" r="8" fill="#16364e"/>
+  <circle cx="274.5" cy="277" r="12" stroke="#16364e" stroke-width="2" fill="#faf9f5"/>
+  <circle cx="274.5" cy="277" r="8" fill="#16364e"/>
+  <circle cx="327.5" cy="277" r="12" stroke="#16364e" stroke-width="2" fill="#faf9f5"/>
+  <circle cx="327.5" cy="277" r="8" fill="#16364e"/>
+  <text x="447" y="361" text-anchor="middle" font-size="27" fill="#c05020" font-style="italic">g⁻</text>
+  <text x="49" y="360" text-anchor="middle" font-size="22" fill="#16364e">−1</text>
+  <circle cx="248" cy="353" r="12" stroke="#c05020" stroke-width="2" fill="#faf9f5"/>
+  <circle cx="248" cy="353" r="8" fill="#c05020"/>
+  <path d="M80 24 80 378" stroke="#d9e3ea" stroke-width="1.5"/>
+  <path d="M414 24 414 378" stroke="#d9e3ea" stroke-width="1.5"/>
+</svg>

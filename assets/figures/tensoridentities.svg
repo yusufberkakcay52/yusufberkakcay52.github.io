@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Georgia, Times New Roman, serif">
+  <title>Symmetries of the Riemann tensor. Swapping the two index pairs preserves the sign. Reversing the first pair changes the sign.</title>
+  <path d="M233 54 C233 127.0 61 127.0 61 200" stroke="#faf9f5" stroke-width="14"/>
+  <path d="M233 54 C233 127.0 61 127.0 61 200" stroke="#16776f" stroke-width="7"/>
+  <path d="M307 54 C307 127.0 135 127.0 135 200" stroke="#faf9f5" stroke-width="14"/>
+  <path d="M307 54 C307 127.0 135 127.0 135 200" stroke="#16776f" stroke-width="7"/>
+  <path d="M61 54 C61 127.0 233 127.0 233 200" stroke="#faf9f5" stroke-width="14"/>
+  <path d="M61 54 C61 127.0 233 127.0 233 200" stroke="#16364e" stroke-width="7"/>
+  <path d="M135 54 C135 127.0 307 127.0 307 200" stroke="#faf9f5" stroke-width="14"/>
+  <path d="M135 54 C135 127.0 307 127.0 307 200" stroke="#16364e" stroke-width="7"/>
+  <path d="M61 200 C61 273.0 135 273.0 135 346" stroke="#faf9f5" stroke-width="14"/>
+  <path d="M61 200 C61 273.0 135 273.0 135 346" stroke="#16776f" stroke-width="7"/>
+  <path d="M135 200 C135 273.0 61 273.0 61 346" stroke="#faf9f5" stroke-width="14"/>
+  <path d="M135 200 C135 273.0 61 273.0 61 346" stroke="#16776f" stroke-width="7"/>
+  <path d="M233 200 C233 273.0 233 273.0 233 346" stroke="#faf9f5" stroke-width="14"/>
+  <path d="M233 200 C233 273.0 233 273.0 233 346" stroke="#16364e" stroke-width="7"/>
+  <path d="M307 200 C307 273.0 307 273.0 307 346" stroke="#faf9f5" stroke-width="14"/>
+  <path d="M307 200 C307 273.0 307 273.0 307 346" stroke="#16364e" stroke-width="7"/>
+  <circle cx="61" cy="54" r="21" stroke="#16364e" stroke-width="2.4" fill="#faf9f5"/>
+  <text x="61" y="62" text-anchor="middle" font-size="25" fill="#16364e" font-style="italic">i</text>
+  <circle cx="135" cy="54" r="21" stroke="#16364e" stroke-width="2.4" fill="#faf9f5"/>
+  <text x="135" y="62" text-anchor="middle" font-size="25" fill="#16364e" font-style="italic">j</text>
+  <circle cx="233" cy="54" r="21" stroke="#16776f" stroke-width="2.4" fill="#faf9f5"/>
+  <text x="233" y="62" text-anchor="middle" font-size="25" fill="#16776f" font-style="italic">k</text>
+  <circle cx="307" cy="54" r="21" stroke="#16776f" stroke-width="2.4" fill="#faf9f5"/>
+  <text x="307" y="62" text-anchor="middle" font-size="25" fill="#16776f" font-style="italic">l</text>
+  <text x="426" y="63" text-anchor="end" font-size="32" fill="#16364e" font-style="italic">R</text>
+  <text x="428" y="69" text-anchor="start" font-size="21" fill="#16364e" font-style="italic">ijkl</text>
+  <circle cx="61" cy="200" r="21" stroke="#16776f" stroke-width="2.4" fill="#faf9f5"/>
+  <text x="61" y="208" text-anchor="middle" font-size="25" fill="#16776f" font-style="italic">k</text>
+  <circle cx="135" cy="200" r="21" stroke="#16776f" stroke-width="2.4" fill="#faf9f5"/>
+  <text x="135" y="208" text-anchor="middle" font-size="25" fill="#16776f" font-style="italic">l</text>
+  <circle cx="233" cy="200" r="21" stroke="#16364e" stroke-width="2.4" fill="#faf9f5"/>
+  <text x="233" y="208" text-anchor="middle" font-size="25" fill="#16364e" font-style="italic">i</text>
+  <circle cx="307" cy="200" r="21" stroke="#16364e" stroke-width="2.4" fill="#faf9f5"/>
+  <text x="307" y="208" text-anchor="middle" font-size="25" fill="#16364e" font-style="italic">j</text>
+  <text x="426" y="209" text-anchor="end" font-size="32" fill="#16364e" font-style="italic">R</text>
+  <text x="428" y="215" text-anchor="start" font-size="21" fill="#16364e" font-style="italic">klij</text>
+  <circle cx="61" cy="346" r="21" stroke="#16776f" stroke-width="2.4" fill="#faf9f5"/>
+  <text x="61" y="354" text-anchor="middle" font-size="25" fill="#16776f" font-style="italic">l</text>
+  <circle cx="135" cy="346" r="21" stroke="#16776f" stroke-width="2.4" fill="#faf9f5"/>
+  <text x="135" y="354" text-anchor="middle" font-size="25" fill="#16776f" font-style="italic">k</text>
+  <circle cx="233" cy="346" r="21" stroke="#16364e" stroke-width="2.4" fill="#faf9f5"/>
+  <text x="233" y="354" text-anchor="middle" font-size="25" fill="#16364e" font-style="italic">i</text>
+  <circle cx="307" cy="346" r="21" stroke="#16364e" stroke-width="2.4" fill="#faf9f5"/>
+  <text x="307" y="354" text-anchor="middle" font-size="25" fill="#16364e" font-style="italic">j</text>
+  <text x="426" y="355" text-anchor="end" font-size="32" fill="#c05020" font-style="italic">−R</text>
+  <text x="428" y="361" text-anchor="start" font-size="21" fill="#c05020" font-style="italic">lkij</text>
+  <text x="428" y="133" text-anchor="middle" font-size="28" fill="#356582">=</text>
+  <text x="428" y="279" text-anchor="middle" font-size="28" fill="#356582">=</text>
+</svg>

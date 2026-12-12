@@ -23,8 +23,10 @@ layout: default
     </div>
     {% if page.topic == 'urdım' %}
       {% include liouville-sphere.html %}
-    {% else %}
-      <canvas class="figure" data-topic="{{ page.topic }}" width="1500" height="1200" aria-hidden="true"></canvas>
+    {% elsif site.data.figures[page.topic] %}
+      <img class="figure" width="500" height="400"
+           src="{{ '/assets/figures/' | append: page.topic | append: '.svg' | relative_url }}"
+           alt="{{ site.data.figures[page.topic] | escape }}">
     {% endif %}
   </div>
   <section class="resources">

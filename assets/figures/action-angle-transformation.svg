@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Georgia, Times New Roman, serif">
+  <title>A harmonic oscillator orbit in phase space. The enclosed area is 2πJ. The angle θ is measured on the circle in scaled coordinates.</title>
+  <defs><pattern id="action" width="8" height="8" patternTransform="rotate(35)" patternUnits="userSpaceOnUse"><path d="M0 0V8" stroke="#356582" stroke-width="1.6" opacity=".5"/></pattern></defs>
+  <ellipse cx="235" cy="201" rx="161" ry="161" stroke="#16364e" stroke-width="2.3" fill="url(#action)"/>
+  <path d="M27 201 447 201" stroke="#879eaa" stroke-width="1.4"/>
+  <path d="M439.8 197.52 447 201 439.8 204.48Z" stroke="#879eaa" stroke-width="1.1" fill="#879eaa"/>
+  <text x="460" y="207" text-anchor="middle" font-size="23" fill="#16364e" font-style="italic">q</text>
+  <path d="M235 381 235 17" stroke="#879eaa" stroke-width="1.4"/>
+  <path d="M231.09 25.1 235 17 238.91 25.1Z" stroke="#879eaa" stroke-width="1.1" fill="#879eaa"/>
+  <text x="252" y="33" text-anchor="middle" font-size="25" fill="#16364e" font-style="italic">p</text>
+  <path d="M235 201 396 201 395.93 205.73 395.72 210.45 395.38 215.17 394.89 219.87 394.27 224.56 393.51 229.23 392.61 233.87 391.57 238.49 390.41 243.07 389.1 247.62 387.67 252.12 386.1 256.58 384.4 261 382.58 265.36 380.62 269.67 378.54 273.91 376.34 278.1 374.01 282.22 371.57 286.27 369 290.24 366.33 294.14 363.53 297.95 360.63 301.69 357.62 305.33 354.5 308.89 351.28 312.35 347.96 315.72 344.54 318.99 341.03 322.16 337.43 325.22 333.73 328.17 329.96 331.02Z" stroke="#c05020" stroke-width="2.4" fill="#f8e5d7"/>
+  <path d="M235 201 329.96 331.02" stroke="#c05020" stroke-width="2.4"/>
+  <path d="M396 201 395.93 205.73 395.72 210.45 395.38 215.17 394.89 219.87 394.27 224.56 393.51 229.23 392.61 233.87 391.57 238.49 390.41 243.07 389.1 247.62 387.67 252.12 386.1 256.58 384.4 261 382.58 265.36 380.62 269.67 378.54 273.91 376.34 278.1 374.01 282.22 371.57 286.27 369 290.24 366.33 294.14 363.53 297.95 360.63 301.69 357.62 305.33 354.5 308.89 351.28 312.35 347.96 315.72 344.54 318.99 341.03 322.16 337.43 325.22 333.73 328.17 329.96 331.02" stroke="#c05020" stroke-width="3.5"/>
+  <circle cx="329.96" cy="331.02" r="8" stroke="#faf9f5" stroke-width="1.4" fill="#c05020"/>
+  <path d="M301 201 C300.73 204.43 300.73 207.91 300.19 211.3 299.66 214.69 298.84 218.08 297.79 221.34 296.73 224.61 295.4 227.83 293.84 230.89 292.29 233.95 290.47 236.93 288.46 239.71 286.45 242.49 284.19 245.14 281.77 247.57 279.34 250 276.54 252.06 273.93 254.3" stroke="#c05020" stroke-width="2.3"/>
+  <path d="M283.64 251.91 273.93 254.3 278.09 245.21Z" stroke="#c05020" stroke-width="1.1" fill="#c05020"/>
+  <text x="327" y="247" text-anchor="middle" font-size="30" fill="#c05020" font-style="italic">θ</text>
+  <path d="M115.99 85.14 127.35 81.28 123.31 92.58Z" stroke="#16364e" stroke-width="1.1" fill="#16364e"/>
+  <path d="M101.58 299.93 99.59 288.1 110.1 293.89Z" stroke="#16364e" stroke-width="1.1" fill="#16364e"/>
+  <text x="178" y="148" text-anchor="middle" font-size="27" fill="#16364e" font-style="italic" stroke="#faf9f5" stroke-width="6" paint-order="stroke">2πJ</text>
+</svg>

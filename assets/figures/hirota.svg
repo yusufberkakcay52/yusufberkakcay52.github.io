@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Georgia, Times New Roman, serif">
+  <title>The alternating binomial coefficients of the fourth Hirota derivative. Each left step differentiates f. Each right step differentiates g and reverses the sign.</title>
+  <path d="M250 46 203 111" stroke="#356582" stroke-width="1.8"/>
+  <path d="M230.78 77.78 224.62 81.1 225.85 74.21Z" stroke="#356582" stroke-width="1.1" fill="#356582"/>
+  <path d="M250 46 297 111" stroke="#c05020" stroke-width="1.8"/>
+  <path d="M274.15 74.21 275.38 81.1 269.22 77.78Z" stroke="#c05020" stroke-width="1.1" fill="#c05020"/>
+  <path d="M203 111 156 176" stroke="#356582" stroke-width="1.8"/>
+  <path d="M183.78 142.78 177.62 146.1 178.85 139.21Z" stroke="#356582" stroke-width="1.1" fill="#356582"/>
+  <path d="M203 111 250 176" stroke="#c05020" stroke-width="1.8"/>
+  <path d="M227.15 139.21 228.38 146.1 222.22 142.78Z" stroke="#c05020" stroke-width="1.1" fill="#c05020"/>
+  <path d="M297 111 250 176" stroke="#356582" stroke-width="1.8"/>
+  <path d="M277.78 142.78 271.62 146.1 272.85 139.21Z" stroke="#356582" stroke-width="1.1" fill="#356582"/>
+  <path d="M297 111 344 176" stroke="#c05020" stroke-width="1.8"/>
+  <path d="M321.15 139.21 322.38 146.1 316.22 142.78Z" stroke="#c05020" stroke-width="1.1" fill="#c05020"/>
+  <path d="M156 176 109 241" stroke="#356582" stroke-width="1.8"/>
+  <path d="M136.78 207.78 130.62 211.1 131.85 204.21Z" stroke="#356582" stroke-width="1.1" fill="#356582"/>
+  <path d="M156 176 203 241" stroke="#c05020" stroke-width="1.8"/>
+  <path d="M180.15 204.21 181.38 211.1 175.22 207.78Z" stroke="#c05020" stroke-width="1.1" fill="#c05020"/>
+  <path d="M250 176 203 241" stroke="#356582" stroke-width="1.8"/>
+  <path d="M230.78 207.78 224.62 211.1 225.85 204.21Z" stroke="#356582" stroke-width="1.1" fill="#356582"/>
+  <path d="M250 176 297 241" stroke="#c05020" stroke-width="1.8"/>
+  <path d="M274.15 204.21 275.38 211.1 269.22 207.78Z" stroke="#c05020" stroke-width="1.1" fill="#c05020"/>
+  <path d="M344 176 297 241" stroke="#356582" stroke-width="1.8"/>
+  <path d="M324.78 207.78 318.62 211.1 319.85 204.21Z" stroke="#356582" stroke-width="1.1" fill="#356582"/>
+  <path d="M344 176 391 241" stroke="#c05020" stroke-width="1.8"/>
+  <path d="M368.15 204.21 369.38 211.1 363.22 207.78Z" stroke="#c05020" stroke-width="1.1" fill="#c05020"/>
+  <path d="M109 241 62 306" stroke="#356582" stroke-width="1.8"/>
+  <path d="M89.78 272.78 83.62 276.1 84.85 269.21Z" stroke="#356582" stroke-width="1.1" fill="#356582"/>
+  <path d="M109 241 156 306" stroke="#c05020" stroke-width="1.8"/>
+  <path d="M133.15 269.21 134.38 276.1 128.22 272.78Z" stroke="#c05020" stroke-width="1.1" fill="#c05020"/>
+  <path d="M203 241 156 306" stroke="#356582" stroke-width="1.8"/>
+  <path d="M183.78 272.78 177.62 276.1 178.85 269.21Z" stroke="#356582" stroke-width="1.1" fill="#356582"/>
+  <path d="M203 241 250 306" stroke="#c05020" stroke-width="1.8"/>
+  <path d="M227.15 269.21 228.38 276.1 222.22 272.78Z" stroke="#c05020" stroke-width="1.1" fill="#c05020"/>
+  <path d="M297 241 250 306" stroke="#356582" stroke-width="1.8"/>
+  <path d="M277.78 272.78 271.62 276.1 272.85 269.21Z" stroke="#356582" stroke-width="1.1" fill="#356582"/>
+  <path d="M297 241 344 306" stroke="#c05020" stroke-width="1.8"/>
+  <path d="M321.15 269.21 322.38 276.1 316.22 272.78Z" stroke="#c05020" stroke-width="1.1" fill="#c05020"/>
+  <path d="M391 241 344 306" stroke="#356582" stroke-width="1.8"/>
+  <path d="M371.78 272.78 365.62 276.1 366.85 269.21Z" stroke="#356582" stroke-width="1.1" fill="#356582"/>
+  <path d="M391 241 438 306" stroke="#c05020" stroke-width="1.8"/>
+  <path d="M415.15 269.21 416.38 276.1 410.22 272.78Z" stroke="#c05020" stroke-width="1.1" fill="#c05020"/>
+  <circle cx="250" cy="46" r="20" stroke="#16364e" stroke-width="2" fill="#faf9f5"/>
+  <text x="250" y="53" text-anchor="middle" font-size="21" fill="#16364e">1</text>
+  <circle cx="203" cy="111" r="20" stroke="#16364e" stroke-width="2" fill="#faf9f5"/>
+  <text x="203" y="118" text-anchor="middle" font-size="21" fill="#16364e">1</text>
+  <circle cx="297" cy="111" r="20" stroke="#c05020" stroke-width="2" fill="#faf9f5"/>
+  <text x="297" y="118" text-anchor="middle" font-size="21" fill="#c05020">−1</text>
+  <circle cx="156" cy="176" r="20" stroke="#16364e" stroke-width="2" fill="#faf9f5"/>
+  <text x="156" y="183" text-anchor="middle" font-size="21" fill="#16364e">1</text>
+  <circle cx="250" cy="176" r="20" stroke="#c05020" stroke-width="2" fill="#faf9f5"/>
+  <text x="250" y="183" text-anchor="middle" font-size="21" fill="#c05020">−2</text>
+  <circle cx="344" cy="176" r="20" stroke="#16364e" stroke-width="2" fill="#faf9f5"/>
+  <text x="344" y="183" text-anchor="middle" font-size="21" fill="#16364e">1</text>
+  <circle cx="109" cy="241" r="20" stroke="#16364e" stroke-width="2" fill="#faf9f5"/>
+  <text x="109" y="248" text-anchor="middle" font-size="21" fill="#16364e">1</text>
+  <circle cx="203" cy="241" r="20" stroke="#c05020" stroke-width="2" fill="#faf9f5"/>
+  <text x="203" y="248" text-anchor="middle" font-size="21" fill="#c05020">−3</text>
+  <circle cx="297" cy="241" r="20" stroke="#16364e" stroke-width="2" fill="#faf9f5"/>
+  <text x="297" y="248" text-anchor="middle" font-size="21" fill="#16364e">3</text>
+  <circle cx="391" cy="241" r="20" stroke="#c05020" stroke-width="2" fill="#faf9f5"/>
+  <text x="391" y="248" text-anchor="middle" font-size="21" fill="#c05020">−1</text>
+  <circle cx="62" cy="306" r="23" stroke="#16364e" stroke-width="2" fill="#16364e"/>
+  <text x="62" y="313" text-anchor="middle" font-size="21" fill="#faf9f5">1</text>
+  <text x="62" y="364" text-anchor="middle" font-size="24" fill="#16364e" font-style="italic">f⁽⁴⁾g</text>
+  <circle cx="156" cy="306" r="23" stroke="#c05020" stroke-width="2" fill="#c05020"/>
+  <text x="156" y="313" text-anchor="middle" font-size="21" fill="#faf9f5">−4</text>
+  <text x="156" y="364" text-anchor="middle" font-size="24" fill="#16364e" font-style="italic">f‴g′</text>
+  <circle cx="250" cy="306" r="23" stroke="#16364e" stroke-width="2" fill="#16364e"/>
+  <text x="250" y="313" text-anchor="middle" font-size="21" fill="#faf9f5">6</text>
+  <text x="250" y="364" text-anchor="middle" font-size="24" fill="#16364e" font-style="italic">f″g″</text>
+  <circle cx="344" cy="306" r="23" stroke="#c05020" stroke-width="2" fill="#c05020"/>
+  <text x="344" y="313" text-anchor="middle" font-size="21" fill="#faf9f5">−4</text>
+  <text x="344" y="364" text-anchor="middle" font-size="24" fill="#16364e" font-style="italic">f′g‴</text>
+  <circle cx="438" cy="306" r="23" stroke="#16364e" stroke-width="2" fill="#16364e"/>
+  <text x="438" y="313" text-anchor="middle" font-size="21" fill="#faf9f5">1</text>
+  <text x="438" y="364" text-anchor="middle" font-size="24" fill="#16364e" font-style="italic">fg⁽⁴⁾</text>
+  <text x="151" y="57" text-anchor="middle" font-size="26" fill="#356582" font-style="italic">∂ₓ</text>
+  <text x="349" y="57" text-anchor="middle" font-size="26" fill="#c05020" font-style="italic">−∂ₓ′</text>
+</svg>
