@@ -1,5 +1,13 @@
-# Solitons
+---
+layout: project
+title: Solitons
+topic: soliton
+group: projects
+position: 17
+resources:
+- label: Solitons and zero curvature
+  file: Zero_Curvature_Representation.nb
+  format: Mathematica notebook
+---
 
-This code includes some calculations about the soliton solutions to KdV equation, Fermi-Pasta-Ulam model and Zero Curvature Representation of KdV equation.
-
- - [Zero_Curvature_Representation.nb](../projects/code/Zero_Curvature_Representation.nb)
+I explore solitary waves in the Korteweg–de Vries (KdV) equation and the Fermi–Pasta–Ulam model. The notebook also examines the zero-curvature representation of KdV, in which the nonlinear equation arises as the compatibility condition for a pair of linear equations.

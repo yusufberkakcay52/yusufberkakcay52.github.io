@@ -1,5 +1,15 @@
-# Summer Internship on Statistical Mechanics
+---
+layout: project
+title: Summer Internship on Statistical Mechanics
+topic: internship
+group: talks
+position: 24
+resources:
+- label: Macroscopic Quantities from Microscopic Dynamics in Equilibrium Statistical Mechanics
+  file: Macroscopic_Quantities_from_Microscopic_Dynamics_in_Equilibrium_Statistical_Mechanics.pdf
+  format: Internship report · PDF · 61 pages
+---
 
-In the summer of 2026, I had the opportunity to complete an internship at ISC-CNR in Florence, supervised by Prof. Stefano Ruffo. My internship report is available here.
+How do the microscopic equations of motion of many particles determine measurable quantities such as temperature? I studied this question during my summer 2026 internship at ISC-CNR in Florence, under the supervision of Prof. Stefano Ruffo.
 
-  - [Macroscopic_Quantities_from_Microscopic_Dynamics_in_Equilibrium_Statistical_Mechanics.pdf](../projects/code/Macroscopic_Quantities_from_Microscopic_Dynamics_in_Equilibrium_Statistical_Mechanics.pdf)
+My report compares the microcanonical and canonical ensembles and examines systems with modified kinetic energy, including the one-dimensional XY model.

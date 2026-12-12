@@ -1,5 +1,15 @@
-# Curvature Calculations
+---
+layout: project
+title: Curvature Calculations
+topic: curvature_calculation
+group: projects
+position: 11
+resources:
+- label: Curvature of the hyperbolic plane
+  file: curvature_calculation.nb
+  format: Mathematica notebook
+---
 
-This code evaluates the Christoffel symbols, the Riemann tensor, the Ricci tensor, and the Ricci scalar for a given metric. Specifically, we consider the metric of the two-dimensional hyperbolic space and show that it has constant negative curvature.
+Starting from a metric, I calculate the Christoffel symbols, the Riemann and Ricci tensors, and the Ricci scalar.
 
- - [curvature_calculation.nb](../projects/code/curvature_calculation.nb)
+I apply the calculation to the hyperbolic plane to verify that its curvature is negative and has the same value at every point.

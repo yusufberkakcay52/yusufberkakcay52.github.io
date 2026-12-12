@@ -1,12 +1,15 @@
-# Action–Angle Variables for the Harmonic Oscillator
+---
+layout: project
+title: Action–Angle Variables for the Harmonic Oscillator
+topic: action-angle-transformation
+group: projects
+position: 8
+resources:
+- label: Action–angle coordinates
+  file: action_angle_transformation.nb
+  format: Mathematica notebook
+---
 
-This code constructs the action–angle variables (J, θ) for the
-one-dimensional harmonic oscillator and verifies that the transformation
-(q, p) → (J, θ) is canonical.
+For a one-dimensional harmonic oscillator, the action J labels a closed orbit in phase space and the angle θ tracks motion along it.
 
-To check this, we compute the Poisson bracket {θ, J}.
-As expected, the result is {θ, J} = 1,
-confirming that (J, θ) form a canonical pair.
-
-
-- [action_angle_transformation.nb](../projects/code/action_angle_transformation.nb)
+I construct these variables from position q and momentum p, then compute the Poisson bracket {θ, J} = 1 to verify that the transformation is canonical.

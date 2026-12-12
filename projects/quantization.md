@@ -1,5 +1,15 @@
-# Geometric Quantization
+---
+layout: project
+title: Geometric Quantization
+topic: quantization
+group: talks
+position: 22
+resources:
+- label: The Geometry of Quantization
+  file: The_Geometry_of_Quantization.pdf
+  format: Presentation notes · PDF · 20 pages
+---
 
-I gave a talk to Math graduate students in Boğaziçi about Geometric Quantization, focusing to WKB approximation and its connection with Lagrangian submanifolds in symplectic geometry. This is my notes on this topic, mainly based on the book 'Lectures on the Geometry of Quantization' of Weinstein and Bates.
+Starting with the harmonic oscillator, I explored how the WKB approximation connects quantum mechanics to the geometry of classical phase space. The central objects in this connection are Lagrangian submanifolds.
 
- - [The_Geometry_of_Quantization.pdf](../projects/code/The_Geometry_of_Quantization.pdf)
+I prepared these notes for a talk to mathematics graduate students at Boğaziçi University, drawing mainly on *Lectures on the Geometry of Quantization* by Sean Bates and Alan Weinstein.

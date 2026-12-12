@@ -1,9 +1,17 @@
-# Lagrange Resolvents
+---
+layout: project
+title: Lagrange Resolvents
+topic: resolvent
+group: projects
+position: 3
+resources:
+- label: Solving a cubic with a resolvent
+  file: lagrange_resolvent.nb
+  format: Mathematica notebook
+---
 
-The Lagrange resolvent is a method for solving cubic equations. For a given cubic polynomial, one first associates a corresponding sextic polynomial, called the Lagrange resolvent. Then, with the aid of the Lagrange resolvent, one finds the three roots of the cubic equation.
+I use a Lagrange resolvent to find the three roots of the cubic
 
-In this code, we apply this method to the cubic equation
+x³ + (3/2)x² − (11/2)x − 3 = 0.
 
-x³ + (3/2)x² − (11/2)x − 3 = 0
-
- - [lagrange_resolvent.nb](../projects/code/lagrange_resolvent.nb)
+The notebook constructs a sixth-degree polynomial from permutations of the roots. Its symmetry makes it possible to solve for combinations of the roots and then recover the roots themselves.

@@ -1,7 +1,15 @@
-# Approximation of the Absolute Value Function
+---
+layout: project
+title: Approximation of the Absolute Value Function
+topic: approximation
+group: projects
+position: 2
+resources:
+- label: Polynomial approximations
+  file: approximation_absolute_value.nb
+  format: Mathematica notebook
+---
 
-In this code, we define a recurrence relation for a sequence of polynomials. One can show that this sequence converges to the absolute value function, so it can be used to approximate it. We check this fact for the first few polynomials.
+How closely can a smooth polynomial follow the sharp corner of |x| at the origin? Starting from the zero polynomial, I generate successive approximations on [−1, 1] and plot the first few together.
 
-This is, in fact, a consequence of a more general result known as the Weierstrass Approximation Theorem.
-
- - [approximation_absolute_value.nb](../projects/code/approximation_absolute_value.nb)
+The sequence converges to |x|. It gives a concrete example of the Weierstrass approximation theorem, which guarantees that polynomials can approximate any continuous function on a closed, bounded interval uniformly.

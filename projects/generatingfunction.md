@@ -1,5 +1,15 @@
-# Canonical Transformations and Generating Functions
+---
+layout: project
+title: Canonical Transformations and Generating Functions
+topic: generatingfunction
+group: projects
+position: 7
+resources:
+- label: Canonical transformations
+  file: generatingfunction.nb
+  format: Mathematica notebook
+---
 
-In this code, we have examined the transformation (x,p) -> (Q,P)=(ax+bp,cx+dp) where a,b,c,d are real numbers. First, we find a criterion for this transformation being a canonical, and then determine a generating function for this case.
+Which linear changes of position and momentum preserve the Hamiltonian structure of a system? I consider the transformation (x, p) → (ax + bp, cx + dp) with real coefficients.
 
- - [generatingfunction.nb](../projects/code/generatingfunction.nb)
+The notebook derives the condition ad − bc = 1 and constructs a generating function for the transformation.

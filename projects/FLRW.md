@@ -1,5 +1,15 @@
-# Expanding Universe
+---
+layout: project
+title: Expanding Universe
+topic: FLRW
+group: projects
+position: 13
+resources:
+- label: FLRW metric calculations
+  file: FLRW_metric_calculations.nb
+  format: Mathematica notebook
+---
 
-In this code, there are several calculations involving the FLRW metric. These may be helpful due to the importance of this metric in general relativity and theoretical cosmology, where it is used to model a homogeneous, isotropic, expanding universe.
+The Friedmann–Lemaître–Robertson–Walker (FLRW) metric describes a universe that is homogeneous and isotropic on large scales. A single scale factor captures how distances between comoving points change over time.
 
- - [FLRW_metric_calculations.nb](../projects/code/FLRW_metric_calculations.nb)
+I compute the Christoffel symbols and curvature tensors for this metric in Mathematica.

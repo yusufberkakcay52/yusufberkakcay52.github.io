@@ -1,5 +1,13 @@
-# KdV equation
+---
+layout: project
+title: KdV equation
+topic: kdv_derivation
+group: projects
+position: 16
+resources:
+- label: Isospectral evolution and KdV
+  file: KdV_like_equation.nb
+  format: Mathematica notebook
+---
 
-In this code, we consider the isospectral problem of a Schrödinger-like operator 𝐿 under a general third-order evolution operator 𝐴. This leads to a KdV-type equation.
-
- - [KdV_like_equation.nb](../projects/code/KdV_like_equation.nb)
+I start with a Schrödinger-type operator L and a general third-order evolution operator A. Requiring the spectrum of L to stay fixed constrains the coefficients of A and leads to a Korteweg–de Vries (KdV) type equation.

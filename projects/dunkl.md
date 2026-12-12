@@ -1,5 +1,15 @@
-# Dunkl Quantum Mechanics
+---
+layout: project
+title: Dunkl Quantum Mechanics
+topic: dunkl
+group: talks
+position: 19
+resources:
+- label: Dunkl–Pauli Oscillator
+  file: Dunkl_Pauli_Oscillator.pdf
+  format: Presentation notes · PDF · 6 pages
+---
 
-These are the notes I used when delivering a presentation at Boğaziçi University. They are mainly based on the paper arXiv:2410.18500.
+In this talk at Boğaziçi University, I explored a two-dimensional oscillator whose mass and frequency vary with time. Replacing ordinary derivatives with Dunkl operators brings reflections into the Pauli equation.
 
- - [Dunkl_Pauli_Oscillator.pdf](../projects/code/Dunkl_Pauli_Oscillator.pdf)
+My presentation notes follow [arXiv:2410.18500](https://arxiv.org/abs/2410.18500) and use the Lewis–Riesenfeld invariant to study the oscillator’s evolution.

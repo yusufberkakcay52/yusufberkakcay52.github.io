@@ -1,7 +1,15 @@
-# Solvable Structures
+---
+layout: project
+title: Solvable Structures
+topic: solvable_structures
+group: talks
+position: 20
+resources:
+- label: Solvable Structures for Hamiltonian Systems
+  file: Solvable_Structures_for_Hamiltonian_Systems.pdf
+  format: Course report · PDF · 12 pages
+---
 
-Here are my report on Solvable structures. I prepared this report as a part of the PHYS 177 course I have taken in Bogazici University. It is mainly based on the paper arXiv:2504.02189.
+How can the geometry of a Hamiltonian system help us solve its equations of motion? In this report for PHYS 177 at Boğaziçi University, I introduce solvable structures for ordinary differential equations and apply the method to the Calogero–Moser system.
 
- - [Solvable_Structures_for_Hamiltonian_Systems.pdf](../projects/code/Solvable_Structures_for_Hamiltonian_Systems.pdf)
-
-
+The report draws primarily on [arXiv:2504.02189](https://arxiv.org/abs/2504.02189).

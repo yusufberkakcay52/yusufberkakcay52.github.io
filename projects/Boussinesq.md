@@ -1,8 +1,15 @@
-# A Derivation for the Boussinesq Equation
+---
+layout: project
+title: A Derivation for the Boussinesq Equation
+topic: Boussinesq
+group: projects
+position: 15
+resources:
+- label: Deriving the Boussinesq equation
+  file: Boussinesq_equation.nb
+  format: Mathematica notebook
+---
 
-This code shows a derivation of the Boussinesq equation. This equation is of great interest since it leads to an integrable system.
+I derive the Boussinesq equation by asking how a third-order differential operator L can evolve while its spectrum stays fixed.
 
-We derive the Boussinesq equation by means of an isospectral problem. We consider the isospectral problem of a general third-order differential operator 𝐿 under a Schrödinger-like evolution operator 
-𝐴, which leads us to the Boussinesq equation.
-
-- [Boussinesq_equation.nb](../projects/code/Boussinesq_equation.nb)
+Taking a Schrödinger-type operator A to govern the evolution, I work out the compatibility conditions. They lead to the Boussinesq equation and reveal its connection to integrable systems.

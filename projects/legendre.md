@@ -1,7 +1,15 @@
-# Legendre Transformation
+---
+layout: project
+title: Legendre Transformation
+topic: legendre
+group: projects
+position: 4
+resources:
+- label: Legendre transforms
+  file: Legendre_Transformation.nb
+  format: Mathematica notebook
+---
 
-The Legendre transformation is a mathematical tool that relates Lagrangian and Hamiltonian mechanics, as well as different thermodynamic potentials such as enthalpy and free energy. Thus, it has great theoretical and practical importance.
+A Legendre transformation replaces a variable with its conjugate, the slope of the original function. I compute the transform for several examples in Mathematica.
 
-This code calculates the Legendre transformation of a given function. Several examples are included in the code.
-
- - [Legendre_Transformation.nb](../projects/code/Legendre_Transformation.nb)
+In mechanics, this change of variables connects the Lagrangian and Hamiltonian descriptions. In thermodynamics, it relates potentials such as enthalpy and free energy.

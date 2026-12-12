@@ -1,5 +1,15 @@
-# Differential Geometry of Surfaces
+---
+layout: project
+title: Differential Geometry of Surfaces
+topic: fundamental_forms
+group: projects
+position: 9
+resources:
+- label: Fundamental forms and curvature
+  file: first_second_fundamental_forms.nb
+  format: Mathematica notebook
+---
 
-In this code, we have calculated the first and second fundamental forms, as well as the Gaussian and mean curvatures, for two parametrized surfaces.
+I compare two surfaces of revolution by computing their first and second fundamental forms. The first describes distances along a surface, while the second describes how the surface bends in space.
 
- - [first_second_fundamental_forms.nb](../projects/code/first_second_fundamental_forms.nb)
+I use these forms to calculate the Gaussian and mean curvatures of each surface.

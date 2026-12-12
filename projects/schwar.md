@@ -1,5 +1,15 @@
-# Schwarzschild Metric
+---
+layout: project
+title: Schwarzschild Metric
+topic: schwar
+group: projects
+position: 12
+resources:
+- label: Deriving the Schwarzschild metric
+  file: schwarzchild_derivation.nb
+  format: Mathematica notebook
+---
 
-This code derives the equations satisfied by the Schwarzschild metric. The solution of these equations yields the Schwarzschild metric. This metric describes empty vacuum spacetime and can therefore be used to model black holes.
+The Schwarzschild metric describes the vacuum geometry outside a static, spherically symmetric mass. It also describes the exterior of a nonrotating, uncharged black hole.
 
- - [schwarzchild_derivation.nb](../projects/code/schwarzchild_derivation.nb)
+I derive the differential equations that determine the metric by imposing Einstein’s vacuum field equations.

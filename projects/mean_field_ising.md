@@ -1,9 +1,17 @@
-# Mean Field Ising Model and Phase Transitions
+---
+layout: project
+title: Mean Field Ising Model and Phase Transitions
+topic: mean_field_ising
+group: projects
+position: 5
+resources:
+- label: Magnetization and the critical temperature
+  file: Mean_Field_Ising.nb
+  format: Mathematica notebook
+---
 
-The Ising model is a theoretical model that describes the phenomenon of ferromagnetism within the framework of statistical mechanics. One of the methods used to solve the Ising model is the so-called mean-field approximation. This approximation leads to the self-consistency equation
+In the mean-field Ising model, each spin interacts with the average magnetization of its neighbors. At zero external field, the magnetization must satisfy
 
 m = tanh(βJzm).
 
-According to this equation, one expects a phase transition at T=T_c=zJ/k_B. This code studies the solutions of this equation and verifies the existence of a phase transition.
-
- - [Mean_Field_Ising.nb](../projects/code/Mean_Field_Ising.nb)
+I track the solutions as the temperature changes. Below the critical temperature T<sub>c</sub> = zJ/k<sub>B</sub>, two nonzero solutions appear, corresponding to opposite directions of spontaneous magnetization.
